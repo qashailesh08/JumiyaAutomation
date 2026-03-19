@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-19T19:58:53 IST" name="Suite" finished-at="2026-03-19T19:59:19 IST" duration-ms="26224">
+    <groups>
+    </groups>
+    <test started-at="2026-03-19T19:58:53 IST" name="Test" finished-at="2026-03-19T19:59:19 IST" duration-ms="26224">
+      <class name="com.ng.practice.JumiyaAddToCard">
+        <test-method signature="test001_Jumiya_AddToCard()[pri:0, instance:com.ng.practice.JumiyaAddToCard@6340e5f0]" started-at="2026-03-19T19:58:53 IST" name="test001_Jumiya_AddToCard" finished-at="2026-03-19T19:59:19 IST" duration-ms="26145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test001_Jumiya_AddToCard -->
+      </class> <!-- com.ng.practice.JumiyaAddToCard -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
